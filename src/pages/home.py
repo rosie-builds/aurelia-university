@@ -65,8 +65,8 @@ def stats():
 
 def gateways():
     items = [
-        ("Undergraduate","البكالوريوس","Four-year degrees built on a broad first year, then depth.","درجات أربع سنوات تبدأ بسنة عريضة ثم تتعمق.", "37 programmes","٣٧ برنامجًا", "graduation.jpg"),
-        ("Graduate","الدراسات العليا","Taught masters and professional degrees, most with part-time routes.","ماجستير بالدراسة وتخصصات مهنية، وأغلبها بنظام الدوام الجزئي.", "13 programmes","١٣ برنامجًا", "lecture.jpg"),
+        ("Undergraduate","البكالوريوس","Four-year degrees built on a broad first year, then depth.","درجات أربع سنوات تبدأ بسنة عريضة ثم تتعمق.", "38 programmes","٣٨ برنامجًا", "graduation.jpg"),
+        ("Graduate","الدراسات العليا","Taught masters and professional degrees, most with part-time routes.","ماجستير بالدراسة وتخصصات مهنية، وأغلبها بنظام الدوام الجزئي.", "12 programmes","١٢ برنامجًا", "lecture.jpg"),
         ("Doctoral","الدكتوراه","Funded research degrees with a supervisor chosen before you apply.","درجات بحثية ممولة بإشراف يُختار قبل التقديم.", "8 programmes","٨ برامج", "lab.jpg"),
         ("Online & part-time","عن بُعد وبدوام جزئي","Selected graduate degrees taught hybrid, with the same assessment standard.","برامج مختارة بنظام مختلط وبمعيار تقييم واحد.", "5 routes","٥ مسارات", "library.jpg"),
     ]

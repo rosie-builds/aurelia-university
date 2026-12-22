@@ -13,7 +13,7 @@ def intro():
       <div class="stats" data-reveal>
         <div class="stat"><b data-count="9">9</b><span>{T("Faculties","كليات")}</span></div>
         <div class="stat"><b data-count="58">58</b><span>{T("Programmes","برنامجًا")}</span></div>
-        <div class="stat"><b data-count="45">45</b><span>{T("Departments","قسمًا")}</span></div>
+        <div class="stat"><b data-count="42">42</b><span>{T("Departments","قسمًا")}</span></div>
         <div class="stat"><b>6:1</b><span>{T("Students per tutor","طالب لكل مشرف")}</span></div>
       </div>
     </div></section>"""
@@ -97,8 +97,8 @@ def teaching():
 
 def render():
     return (page_hero(SLUG,"Academics","الكليات","Faculties & programmes","الكليات والبرامج",
-                      "Nine faculties, forty-five departments, and a catalogue that tells you what you will actually study.",
-                      "تسع كليات وخمسة وأربعون قسمًا ودليل يوضح ما ستدرسه فعليًا.")
+                      "Nine faculties, forty-two departments, and a catalogue that tells you what you will actually study.",
+                      "تسع كليات واثنان وأربعون قسمًا ودليل يوضح ما ستدرسه فعليًا.")
             + intro()
             + f'<section class="band-sm"><div class="wrap">{faculty_blocks()}</div></section>'
             + catalogue() + teaching()
